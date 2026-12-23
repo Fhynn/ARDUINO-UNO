@@ -1,4 +1,4 @@
-# RFID Vending Machine
+# RFID Vending Machine — Arduino Uno
 
 ## 📋 Deskripsi Project
 
